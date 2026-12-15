@@ -1,0 +1,429 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amrutha P | Data Scientist & AI</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg:#0a0e17;
+  --card:#131d2d;
+  --text:#edf2fb;
+  --muted:#a2aec2;
+  --cyan:#65e4d2;
+  --border:rgba(255,255,255,.1);
+}
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {
+  background:radial-gradient(circle at top right,#18253d,transparent 40%),var(--bg);
+  color:var(--text);
+  font-family:'DM Sans',sans-serif;
+  line-height:1.65;
+}
+a {text-decoration:none;color:inherit}
+.container {width:90%;max-width:1100px;margin:auto}
+nav {
+  position:sticky;top:0;z-index:10;
+  background:#0a0e17ed;
+  border-bottom:1px solid var(--border);
+  padding:18px 0;
+}
+.nav-inner {display:flex;justify-content:space-between;align-items:center}
+.logo {font:700 25px 'Space Grotesk'}
+.logo span {color:var(--cyan)}
+.nav-links {display:flex;gap:25px}
+.nav-links a {color:var(--muted);font-size:14px}
+.nav-links a:hover {color:var(--cyan)}
+.hero {
+  min-height:570px;
+  display:grid;
+  grid-template-columns:1.4fr .7fr;
+  align-items:center;
+  gap:40px;
+  padding:90px 0;
+}
+.eyebrow {color:var(--cyan);font-weight:700;letter-spacing:2px;font-size:13px}
+h1,h2,h3 {font-family:'Space Grotesk',sans-serif;line-height:1.2}
+h1 {font-size:clamp(42px,6vw,70px);margin:20px 0}
+h1 span {color:var(--cyan)}
+p {color:var(--muted)}
+.hero p {font-size:17px;max-width:620px}
+.buttons {display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn {
+  display:inline-block;padding:11px 18px;
+  border:1px solid var(--border);border-radius:9px;
+  font-weight:700;font-size:14px;
+}
+.btn.primary {background:var(--cyan);color:#071411;border-color:var(--cyan)}
+.btn:hover {transform:translateY(-2px);border-color:var(--cyan)}
+.profile {
+  background:linear-gradient(145deg,#19283d,#101725);
+  border:1px solid var(--border);
+  border-radius:22px;padding:28px;
+}
+.avatar {
+  width:105px;height:105px;border-radius:28px;
+  background:linear-gradient(135deg,var(--cyan),#8ba8ff);
+  color:#071411;display:grid;place-items:center;
+  font:700 40px 'Space Grotesk';margin-bottom:22px;
+}
+.profile h3 {margin-bottom:8px}
+.profile p {font-size:14px;margin-bottom:18px}
+.info {border-top:1px solid var(--border);padding:11px 0;font-size:13px;color:var(--muted)}
+.info strong {color:var(--text);float:right}
+section {padding:75px 0}
+.section-title {margin-bottom:30px}
+.section-title small {color:var(--cyan);font-weight:700;letter-spacing:2px}
+.section-title h2 {font-size:38px;margin:10px 0}
+.panel {
+  background:var(--card);border:1px solid var(--border);
+  padding:27px;border-radius:17px;
+}
+.about-grid {display:grid;grid-template-columns:1.2fr .8fr;gap:20px}
+.about-grid p {margin-bottom:13px}
+.stats {display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat {background:#1b293c;padding:18px;border-radius:12px}
+.stat strong {display:block;color:var(--cyan);font-size:18px}
+.stat span {font-size:12px;color:var(--muted)}
+.skills {display:flex;flex-wrap:wrap;gap:10px;margin-top:17px}
+.tag {
+  padding:7px 12px;border-radius:8px;
+  background:#1b293c;border:1px solid var(--border);
+  font-size:13px;color:#cbd6e6;
+}
+.projects {display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.project {
+  background:linear-gradient(145deg,#172438,#101725);
+  border:1px solid var(--border);
+  border-radius:17px;padding:25px;
+  transition:.25s;
+}
+.project:hover {transform:translateY(-5px);border-color:var(--cyan)}
+.project-icon {font-size:28px;margin-bottom:15px}
+.project h3 {font-size:22px;margin-bottom:12px}
+.project p {font-size:14px;min-height:75px}
+.project .skills {margin:16px 0 20px}
+.project .tag {font-size:11px;padding:5px 9px}
+.project-links {display:flex;gap:17px;flex-wrap:wrap}
+.project-links a {font-size:13px;font-weight:700;color:var(--cyan)}
+.project-links a:hover {text-decoration:underline}
+.timeline {border-left:1px solid var(--border);padding-left:25px;margin-left:8px}
+.timeline-item {margin-bottom:28px;position:relative}
+.timeline-item:before {
+  content:"";position:absolute;left:-31px;top:5px;
+  width:11px;height:11px;border-radius:50%;background:var(--cyan)
+}
+.timeline-item h3 {font-size:17px;margin-bottom:5px}
+.timeline-item p {font-size:14px}
+.contact {
+  background:linear-gradient(120deg,#172e39,#17213a);
+  padding:38px;border:1px solid var(--border);border-radius:20px;
+}
+.contact h2 {font-size:35px;margin:10px 0}
+footer {padding:25px 0;border-top:1px solid var(--border);font-size:13px;color:var(--muted)}
+@media(max-width:750px) {
+  .hero,.about-grid,.projects {grid-template-columns:1fr}
+  .hero {padding:65px 0}
+  .nav-links {gap:10px;flex-wrap:wrap;justify-content:flex-end}
+  .section-title h2 {font-size:30px}
+  .project p {min-height:auto}
+}
+@media(max-width:480px) {
+  .nav-inner {align-items:flex-start;gap:12px;flex-direction:column}
+  .nav-links {justify-content:flex-start}
+  .hero h1 {font-size:43px}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="container nav-inner">
+<a href="#home" class="logo">Amrutha<span>.</span></a>
+<div class="nav-links">
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+</nav>
+
+<header class="container hero" id="home">
+<div>
+<div class="eyebrow">DATA SCIENTIST · MACHINE LEARNING · AI</div>
+<h1>Turning Data Into <span>Meaningful Impact.</span></h1>
+<p>
+Aspiring Data Scientist with practical experience in Python, SQL,
+Data Analytics, Machine Learning and Artificial Intelligence.
+I enjoy building data-driven solutions that transform complex
+information into useful insights and predictions.
+</p>
+<div class="buttons">
+<a class="btn primary" href="#projects">Explore Projects ↗</a>
+<a class="btn" href="mailto:amruthapreyala@gmail.com">Contact Me</a>
+<a class="btn" href="https://github.com/Amrutha-DataScientist" target="_blank">GitHub ↗</a>
+</div>
+</div>
+
+<div class="profile">
+<div class="avatar">AP</div>
+<h3>Amrutha P</h3>
+<p>Data Science & Artificial Intelligence</p>
+<div class="info">Location <strong>Andhra Pradesh</strong></div>
+<div class="info">Focus <strong>ML · Analytics · AI</strong></div>
+<div class="info">Opportunities <strong>India / Remote</strong></div>
+</div>
+</header>
+
+<section id="about">
+<div class="container">
+<div class="section-title">
+<small>ABOUT ME</small>
+<h2>Curious by Nature. Driven by Data.</h2>
+</div>
+<div class="about-grid">
+<div class="panel">
+<p>
+I am an aspiring Data Scientist interested in solving real-world
+problems through data analysis, statistical methods and machine
+learning.
+</p>
+<p>
+My experience includes data cleaning, EDA, feature engineering,
+model development, model evaluation and building interactive
+applications using Streamlit.
+</p>
+<p>
+Currently pursuing Advanced Certification in Data Science &
+Artificial Intelligence from iHUB DivyaSampark, IIT Roorkee
+through Intellipaat.
+</p>
+</div>
+<div class="panel stats">
+<div class="stat"><strong>Python</strong><span>Programming & Analysis</span></div>
+<div class="stat"><strong>SQL</strong><span>Data Querying</span></div>
+<div class="stat"><strong>ML</strong><span>Predictive Modeling</span></div>
+<div class="stat"><strong>Power BI</strong><span>Visualization</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<div class="container">
+<div class="section-title">
+<small>MY TOOLKIT</small>
+<h2>Technical Skills</h2>
+</div>
+<div class="panel">
+<h3>Programming & Analytics</h3>
+<div class="skills">
+<span class="tag">Python</span><span class="tag">SQL / MSSQL</span>
+<span class="tag">Pandas</span><span class="tag">NumPy</span>
+<span class="tag">Matplotlib</span><span class="tag">Seaborn</span>
+<span class="tag">Power BI</span><span class="tag">Excel</span>
+</div>
+
+<h3 style="margin-top:25px">Machine Learning & AI</h3>
+<div class="skills">
+  <span class="tag">Scikit-learn</span>
+  <span class="tag">Random Forest</span>
+  <span class="tag">XGBoost</span>
+  <span class="tag">KNN</span>
+  <span class="tag">K-Means</span>
+  <span class="tag">PCA</span>
+  <span class="tag">SMOTE</span>
+  <span class="tag">Feature Engineering</span>
+  <span class="tag">Time Series Analysis</span>
+  <span class="tag">ARMA</span>
+  <span class="tag">ARIMA</span>
+  <span class="tag">SARIMA</span>
+  <span class="tag">Forecasting</span>
+  <span class="tag">NLP</span>
+  <span class="tag">RAG</span>
+  <span class="tag">LangChain</span>
+  <span class="tag">Generative AI</span>
+</div>
+
+<h3 style="margin-top:25px">Development Tools</h3>
+<div class="skills">
+<span class="tag">Streamlit</span><span class="tag">Gradio</span>
+<span class="tag">Git & GitHub</span><span class="tag">Google Colab</span>
+<span class="tag">Jupyter Notebook</span><span class="tag">Render</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="container">
+<div class="section-title">
+<small>SELECTED WORK</small>
+<h2>Featured Projects</h2>
+<p>Practical applications built using machine learning, analytics and AI.</p>
+</div>
+
+<div class="projects">
+
+<article class="project">
+<div class="project-icon">📊</div>
+<h3>Invoice Intelligence</h3>
+<p>
+An interactive invoice dashboard for tracking payment status,
+invoice aging and outstanding balances. Includes client-risk
+analysis, ML-based late-payment predictions and reports that
+explain what is happening and why.
+</p>
+<div class="skills">
+<span class="tag">Python</span><span class="tag">Pandas</span>
+<span class="tag">Random Forest</span><span class="tag">Streamlit</span>
+</div>
+<div class="project-links">
+<a href="https://invoice-intelligence-4qx6.onrender.com/" target="_blank">Live Application ↗</a>
+<a href="https://github.com/Amrutha-DataScientist" target="_blank">GitHub ↗</a>
+</div>
+</article>
+
+<article class="project">
+<div class="project-icon">⚙️</div>
+<h3>Predictive Maintenance</h3>
+<p>
+Predicts machine-failure risk using sensor data and XGBoost.
+Displays risk categories and maintenance alerts, with email
+notifications to help teams respond before equipment breakdowns.
+</p>
+<div class="skills">
+<span class="tag">Python</span><span class="tag">XGBoost</span>
+<span class="tag">Scikit-learn</span><span class="tag">Streamlit</span>
+</div>
+<div class="project-links">
+<a href="https://predictive-maintenance-szi9.onrender.com/" target="_blank">Live Application ↗</a>
+<a href="https://github.com/Amrutha-DataScientist" target="_blank">GitHub ↗</a>
+</div>
+</article>
+
+<article class="project">
+<div class="project-icon">🛡️</div>
+<h3>FraudShield AI</h3>
+<p>
+Evaluates transaction patterns using a trained machine-learning
+model and estimates fraud risk. An interactive application
+helps users identify potentially suspicious transactions.
+</p>
+<div class="skills">
+<span class="tag">Python</span><span class="tag">Machine Learning</span>
+<span class="tag">Scikit-learn</span><span class="tag">Gradio</span>
+</div>
+<div class="project-links">
+<a href="https://fraudshield-ai-1-av9r.onrender.com/" target="_blank">Live Application ↗</a>
+<a href="https://github.com/Amrutha-DataScientist" target="_blank">GitHub ↗</a>
+</div>
+</article>
+
+<article class="project">
+<div class="project-icon">💬</div>
+<h3>Sentiment Analysis</h3>
+<p>
+Analyzes airline-related customer tweets and classifies feedback
+as positive, neutral or negative. Tests and compares machine-learning
+models to evaluate their sentiment classification performance.
+</p>
+<div class="skills">
+<span class="tag">Python</span><span class="tag">NLP</span>
+<span class="tag">TF-IDF</span><span class="tag">Linear SVM</span>
+</div>
+<div class="project-links">
+<a href="https://sentiment-analysis-ed0j.onrender.com/" target="_blank">Live Application ↗</a>
+<a href="https://github.com/Amrutha-DataScientist" target="_blank">GitHub ↗</a>
+</div>
+</article>
+
+<article class="project">
+<div class="project-icon">📈</div>
+<h3>Customer Churn Prediction</h3>
+<p>
+Identifies customers who may leave a business using predictive
+analytics. Applies feature selection and class-imbalance handling
+to support customer-retention decisions.
+</p>
+<div class="skills">
+<span class="tag">Python</span><span class="tag">Pandas</span>
+<span class="tag">SMOTE</span><span class="tag">Logistic Regression</span>
+</div>
+<div class="project-links">
+<a href="https://github.com/Amrutha-DataScientist" target="_blank">GitHub Profile ↗</a>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section id="education">
+<div class="container">
+<div class="section-title">
+<small>MY JOURNEY</small>
+<h2>Education & Training</h2>
+</div>
+<div class="panel timeline">
+<div class="timeline-item">
+<h3>Advanced Certification in Data Science & AI</h3>
+<p>iHUB DivyaSampark, IIT Roorkee · Intellipaat</p>
+<p>Machine Learning, Python, SQL, NLP, Generative AI and practical projects.</p>
+</div>
+<div class="timeline-item">
+<h3>B.Tech — Computer Science & Engineering</h3>
+<p>Ravindra College of Engineering for Women · 2021–2025 · 75%</p>
+</div>
+<div class="timeline-item">
+<h3>Intermediate — MPC</h3>
+<p>Narayana Junior College for Women · 75.6%</p>
+</div>
+<div class="timeline-item">
+<h3>SSC</h3>
+<p>Sri Lakshmi High School · 9.0 GPA</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<div class="contact">
+<div class="eyebrow">LET'S CONNECT</div>
+<h2>Let's Build Something Meaningful.</h2>
+<p>
+Open to entry-level opportunities in Data Science, Machine Learning,
+AI and Data Analytics across Bangalore, Hyderabad and remote locations.
+</p>
+<div class="buttons">
+<a class="btn primary" href="mailto:amruthapreyala@gmail.com">Email Me ↗</a>
+<a class="btn" href="https://github.com/Amrutha-DataScientist" target="_blank">GitHub ↗</a>
+
+<a class="btn"
+   href="https://www.linkedin.com/in/amrutha-preyala/"
+   target="_blank"
+   rel="noopener noreferrer">
+   LinkedIn ↗
+</a>
+
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+© 2026 Amrutha P · Data Scientist & AI
+</div>
+</footer>
+
+</body>
+</html>
